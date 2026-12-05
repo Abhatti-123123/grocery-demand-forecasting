@@ -1,0 +1,9 @@
+pyspark==3.5.*
+pandas
+pyarrow
+numpy
+scikit-learn
+duckdb
+anthropic
+completejourney_py
+# Java 17 required for PySpark (conda: openjdk=17)
